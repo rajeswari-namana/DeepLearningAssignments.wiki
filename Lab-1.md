@@ -34,7 +34,7 @@ The following image shows 4 different hand-written images.
 This data set is loaded into the program by using the following command and is stored in a temporary variable.
 
 
-![](https://raw.githubusercontent.com/rajeswari-namana/DeepLearningAssignments/master/Lab1/Documentation/5.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/DeepLearningAssignments/master/Lab1/Documentation/9.png)
  
 Data set consists of 55000 training data and 10,000 test data, and all are images. Each image is an array size 784.
 
@@ -71,7 +71,7 @@ The different parameters used are as follows:
 
  This method had produced good results since it produced an accuracy value of 91.4% which implies the probability of predicting the digit correctly. So, this model can be considered as a good model. Below image shows the accuracy value produced.
 
-![](https://raw.githubusercontent.com/rajeswari-namana/DeepLearningAssignments/master/Lab1/Documentation/4.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/DeepLearningAssignments/master/Lab1/Documentation/4.png)
  
 ### Conclusion:
 
